@@ -1,0 +1,21 @@
+{
+  "gamerz_riot:root": {
+    "criteria": {
+      "tick": "2025-10-05 08:53:10 +0530"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-10-05 08:53:10 +0530"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:plains": "2025-10-05 08:53:11 +0530"
+    },
+    "done": false
+  },
+  "DataVersion": 4554
+}
